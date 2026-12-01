@@ -7,7 +7,9 @@
             "url": "https://www.youtube.com/watch?v=PsD0NpFSADM",
             "genre": "Romance / Comedy-Drama",
             "year": 2009,
-            "director": "Marc Webb"
+            "director": "Marc Webb",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 10,
@@ -16,7 +18,9 @@
             "url": "https://www.youtube.com/watch?v=73_1biulkYk",
             "genre": "Action / Comedy / Superhero",
             "year": 2024,
-            "director": "Shawn Levy"
+            "director": "Shawn Levy",
+            "cinema": true,
+            "marvel": true
         },
         {
             "rating": 10,
@@ -25,7 +29,20 @@
             "url": "https://www.youtube.com/watch?v=m08TxIsFTRI",
             "genre": "Science Fiction / Adventure",
             "year": 2026,
-            "director": "Phil Lord, Christopher Miller"
+            "director": "Phil Lord, Christopher Miller",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 10,
+            "name": "Hamilton",
+            "image": "/images/movies/hamilton.jpg",
+            "url": "https://www.youtube.com/watch?v=DSCKfXpAGHc",
+            "genre": "History / Drama / Musical",
+            "year": 2025,
+            "director": "Thomas Kail",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 10,
@@ -34,7 +51,42 @@
             "url": "https://www.youtube.com/watch?v=Mzw2ttJD2qQ",
             "genre": "Adventure / Action / Fantasy",
             "year": 2026,
-            "director": "Christopher Nolan"
+            "director": "Christopher Nolan",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 9,
+            "name": "The Avengers",
+            "image": "/images/movies/the-avengers.jpg",
+            "url": "https://www.youtube.com/watch?v=eOrNdBpGMv8",
+            "genre": "Science Fiction / Action / Adventure",
+            "year": 2012,
+            "director": "Joss Whedon",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 9,
+            "name": "EuroTrip",
+            "image": "/images/movies/eurotrip.jpg",
+            "url": "https://www.youtube.com/watch?v=UhaoTcD60q4",
+            "genre": "Comedy",
+            "year": 2004,
+            "director": "Jeff Schaffer, Alec Berg, David Mandel",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 9,
+            "name": "The Invite",
+            "image": "/images/movies/the-invite.jpg",
+            "url": "https://www.youtube.com/watch?v=OJ19I9q_hOQ",
+            "genre": "Comedy / Drama / Romance",
+            "year": 2026,
+            "director": "Olivia Wilde",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 8,
@@ -43,7 +95,9 @@
             "url": "https://www.youtube.com/watch?v=8TZMtslA3UY",
             "genre": "Science Fiction / Action / Adventure",
             "year": 2026,
-            "director": "Destin Daniel Cretton"
+            "director": "Destin Daniel Cretton",
+            "cinema": true,
+            "marvel": true
         },
         {
             "rating": 8,
@@ -52,16 +106,9 @@
             "url": "https://www.youtube.com/watch?v=pAsmrKyMqaA",
             "genre": "Science Fiction / Adventure / Action",
             "year": 2025,
-            "director": "Matt Shakman"
-        },
-        {
-            "rating": 8,
-            "name": "Michael",
-            "image": "/images/movies/michael.jpg",
-            "url": "https://www.youtube.com/watch?v=mbtgEE6rkxw",
-            "genre": "Music / Drama",
-            "year": 2026,
-            "director": "Antoine Fuqua"
+            "director": "Matt Shakman",
+            "cinema": true,
+            "marvel": true
         },
         {
             "rating": 8,
@@ -70,7 +117,9 @@
             "url": "https://www.youtube.com/watch?v=j7jPnwVGdZ8",
             "genre": "Action / Comedy / Romance",
             "year": 2024,
-            "director": "David Leitch"
+            "director": "David Leitch",
+            "cinema": true,
+            "marvel": false
         },
         {
             "rating": 8,
@@ -79,16 +128,64 @@
             "url": "https://www.youtube.com/watch?v=48CtX6OgU3s",
             "genre": "Mystery / Thriller",
             "year": 2025,
-            "director": "Paul Feig"
+            "director": "Paul Feig",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 8,
+            "name": "Watching the Detectives",
+            "image": "/images/movies/watching-the-detectives.jpg",
+            "url": "https://www.youtube.com/watch?v=bW2lrQWDtwo",
+            "genre": "Comedy / Romance",
+            "year": 2007,
+            "director": "Paul Soter",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 8,
+            "name": "Ordinary Angels",
+            "image": "/images/movies/ordinary-angels.jpg",
+            "url": "https://www.youtube.com/watch?v=R1vn8kPgCYA",
+            "genre": "Drama",
+            "year": 2024,
+            "director": "Jon Gunn",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 8,
+            "name": "Michael",
+            "image": "/images/movies/michael.jpg",
+            "url": "https://www.youtube.com/watch?v=mbtgEE6rkxw",
+            "genre": "Music / Drama",
+            "year": 2026,
+            "director": "Antoine Fuqua",
+            "cinema": true,
+            "marvel": false
         },
         {
             "rating": 7,
-            "name": "The Devil Wears Prada 2",
-            "image": "/images/movies/the-devil-wears-prada-2.jpg",
-            "url": "https://www.youtube.com/watch?v=e9HXmMnUEdE",
-            "genre": "Comedy / Drama",
-            "year": 2026,
-            "director": "David Frankel"
+            "name": "Iron Man 2",
+            "image": "/images/movies/iron-man-2.jpg",
+            "url": "https://www.youtube.com/watch?v=BoohRoVA9WQ",
+            "genre": "Action / Science Fiction / Adventure",
+            "year": 2010,
+            "director": "Jon Favreau",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 7,
+            "name": "Thor",
+            "image": "/images/movies/thor.jpg",
+            "url": "https://www.youtube.com/watch?v=JOddp-nlNvQ",
+            "genre": "Adventure / Fantasy / Action",
+            "year": 2011,
+            "director": "Kenneth Branagh",
+            "cinema": false,
+            "marvel": true
         },
         {
             "rating": 7,
@@ -97,7 +194,20 @@
             "url": "https://www.youtube.com/watch?v=c8QY7oHGJww",
             "genre": "Psychological Thriller",
             "year": 2026,
-            "director": "Michael Showalter"
+            "director": "Michael Showalter",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 7,
+            "name": "Voicemails for Isabelle",
+            "image": "/images/movies/voicemails-for-isabelle.jpg",
+            "url": "https://www.youtube.com/watch?v=9mi3YVYm3ZU",
+            "genre": "Romance / Comedy / Drama",
+            "year": 2026,
+            "director": "Leah McKendrick",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 7,
@@ -106,7 +216,53 @@
             "url": "https://www.youtube.com/watch?v=UWMzKXsY9A4",
             "genre": "Horror / Mystery",
             "year": 2025,
-            "director": "Zach Lipovsky, Adam Stein"
+            "director": "Zach Lipovsky, Adam Stein",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 7,
+            "name": "The Devil Wears Prada 2",
+            "image": "/images/movies/the-devil-wears-prada-2.jpg",
+            "url": "https://www.youtube.com/watch?v=e9HXmMnUEdE",
+            "genre": "Comedy / Drama",
+            "year": 2026,
+            "director": "David Frankel",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 7,
+            "name": "People We Meet on Vacation",
+            "image": "/images/movies/people-we-meet-on-vacation.jpg",
+            "url": "https://www.youtube.com/watch?v=m1C9DTOUH5s",
+            "genre": "Comedy / Romance",
+            "year": 2026,
+            "director": "Brett Haley",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 6,
+            "name": "Iron Man 3",
+            "image": "/images/movies/iron-man-3.jpg",
+            "url": "https://www.youtube.com/watch?v=f_h95mEd4TI",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2013,
+            "director": "Shane Black",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
+            "name": "Thunderbolts*",
+            "image": "/images/movies/thunderbolts.jpg",
+            "url": "https://www.youtube.com/watch?v=-sAOWhvheK8",
+            "genre": "Action / Science Fiction / Adventure",
+            "year": 2025,
+            "director": "Jake Schreier",
+            "cinema": true,
+            "marvel": true
         },
         {
             "rating": 6,
@@ -115,7 +271,20 @@
             "url": "https://www.youtube.com/watch?v=jan5CFWs9ic",
             "genre": "Science Fiction / Adventure / Action",
             "year": 2025,
-            "director": "Gareth Edwards"
+            "director": "Gareth Edwards",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 5,
+            "name": "Iron Man",
+            "image": "/images/movies/iron-man.jpg",
+            "url": "https://www.youtube.com/watch?v=8ugaeA-nMTc",
+            "genre": "Action / Science Fiction / Adventure",
+            "year": 2008,
+            "director": "Jon Favreau",
+            "cinema": false,
+            "marvel": true
         },
         {
             "rating": 5,
@@ -124,7 +293,53 @@
             "url": "https://www.youtube.com/watch?v=seX6WMONCkU",
             "genre": "Animation / Action / Fantasy",
             "year": 2025,
-            "director": "Haruo Sotozaki"
+            "director": "Haruo Sotozaki",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 5,
+            "name": "Pride & Prejudice",
+            "image": "/images/movies/pride-and-prejudice.jpg",
+            "url": "https://www.youtube.com/watch?v=Ur_DIHs92NM",
+            "genre": "Drama / Romance",
+            "year": 2005,
+            "director": "Joe Wright",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 4,
+            "name": "Captain America: The First Avenger",
+            "image": "/images/movies/captain-america-first-avenger.jpg",
+            "url": "https://www.youtube.com/watch?v=JerVrbLldXw",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2011,
+            "director": "Joe Johnston",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 4,
+            "name": "Thor: The Dark World",
+            "image": "/images/movies/thor-the-dark-world.jpg",
+            "url": "https://www.youtube.com/watch?v=npvJ9FTgZbM",
+            "genre": "Action / Adventure / Fantasy",
+            "year": 2013,
+            "director": "Alan Taylor",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 4,
+            "name": "One Night Only",
+            "image": "/images/movies/one-night-only.jpg",
+            "url": "https://www.youtube.com/watch?v=JRG244IfrRE",
+            "genre": "Romance / Comedy",
+            "year": 2026,
+            "director": "Will Gluck",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 4,
@@ -133,7 +348,9 @@
             "url": "https://www.youtube.com/watch?v=CoZqL9N6Rx4",
             "genre": "Comedy / Fantasy / Horror",
             "year": 2024,
-            "director": "Tim Burton"
+            "director": "Tim Burton",
+            "cinema": true,
+            "marvel": false
         },
         {
             "rating": 4,
@@ -142,7 +359,31 @@
             "url": "https://www.youtube.com/watch?v=UJrghaPJ0RY",
             "genre": "Horror / Mystery / Crime",
             "year": 2026,
-            "director": "Kevin Williamson"
+            "director": "Kevin Williamson",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 3,
+            "name": "The Incredible Hulk",
+            "image": "/images/movies/the-incredible-hulk.jpg",
+            "url": "https://www.youtube.com/watch?v=xbqNb2PFKKA",
+            "genre": "Science Fiction / Action / Adventure",
+            "year": 2008,
+            "director": "Louis Leterrier",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 3,
+            "name": "Resident Evil",
+            "image": "/images/movies/resident-evil-2026.jpg",
+            "url": "https://www.youtube.com/watch?v=mNd1gb19A-c",
+            "genre": "Horror / Science Fiction / Adventure",
+            "year": 2026,
+            "director": "Zach Cregger",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 1,
@@ -151,7 +392,9 @@
             "url": "https://www.youtube.com/watch?v=0HjdiohVOik",
             "genre": "Horror / Mystery / Science Fiction",
             "year": 2026,
-            "director": "Kane Parsons"
+            "director": "Kane Parsons",
+            "cinema": true,
+            "marvel": false
         }
     ]
 }

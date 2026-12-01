@@ -1,3 +1,4 @@
+import { useMemo, useState } from 'react'
 import type { NextPage } from 'next'
 import Link from 'next/link'
 import Footer from '../../components/footer'
@@ -14,17 +15,49 @@ type Movie = {
     genre: string
     year: number
     director?: string
+    cinema?: boolean
+    marvel?: boolean
 }
 
-const items: TierItem[] = (moviesData.movies as Movie[]).map((m) => ({
-    rating: m.rating,
-    name: m.name,
-    image: m.image,
-    url: m.url,
-    tooltip: [m.name, m.director, m.year].filter(Boolean).join(' · '),
-}))
+const movies = moviesData.movies as Movie[]
+
+type Filter = 'all' | 'cinema' | 'not-cinema' | 'marvel'
+
+const filterOptions: { value: Filter; label: string }[] = [
+    { value: 'all', label: 'All' },
+    { value: 'cinema', label: 'Cinema' },
+    { value: 'not-cinema', label: 'Not cinema' },
+    { value: 'marvel', label: 'Marvel' },
+]
+
+const toItems = (list: Movie[]): TierItem[] =>
+    list.map((m) => ({
+        rating: m.rating,
+        name: m.name,
+        image: m.image,
+        url: m.url,
+        tooltip: [m.name, m.director, m.year].filter(Boolean).join(' · '),
+    }))
 
 const Movies: NextPage = () => {
+    const [filter, setFilter] = useState<Filter>('all')
+
+    const items = useMemo(() => {
+        const filtered = movies.filter((m) => {
+            switch (filter) {
+                case 'cinema':
+                    return m.cinema
+                case 'not-cinema':
+                    return !m.cinema
+                case 'marvel':
+                    return m.marvel
+                default:
+                    return true
+            }
+        })
+        return toItems(filtered)
+    }, [filter])
+
     return (
         <div className="min-h-screen flex flex-col">
             <MetaData
@@ -52,6 +85,24 @@ const Movies: NextPage = () => {
             </section>
 
             <section className="relative z-10 flex-1 max-w-7xl mx-auto w-full px-5 md:px-8 lg:px-12 pb-20">
+                <div className="mb-4 flex items-center gap-2">
+                    {filterOptions.map((opt) => (
+                        <button
+                            key={opt.value}
+                            type="button"
+                            onClick={() => setFilter(opt.value)}
+                            className={
+                                'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors ' +
+                                (filter === opt.value
+                                    ? 'bg-white text-slate-900 border-white'
+                                    : 'bg-white/5 text-slate-300 border-white/10 hover:bg-white/10 hover:text-white')
+                            }
+                        >
+                            {opt.label}
+                        </button>
+                    ))}
+                </div>
+
                 <TierList items={items} tileAspect="2 / 3" />
 
                 <p className="mt-4 text-xs text-slate-500">

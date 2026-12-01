@@ -1,3 +1,4 @@
+import { useMemo, useState } from 'react'
 import type { NextPage } from 'next'
 import Link from 'next/link'
 import Footer from '../../components/footer'
@@ -18,15 +19,33 @@ type Game = {
     note?: string
 }
 
-const items: TierItem[] = (playstationGames.games as Game[]).map((g) => ({
-    rating: g.rating,
-    name: g.name,
-    image: g.image,
-    url: g.url,
-    tooltip: `${g.name} · ${g.platform} · ${g.year}`,
-}))
+const games = playstationGames.games as Game[]
+
+type SeriesFilter = 'all' | "Assassin's Creed" | 'Uncharted'
+
+const filterOptions: { value: SeriesFilter; label: string }[] = [
+    { value: 'all', label: 'All' },
+    { value: "Assassin's Creed", label: "Assassin's Creed" },
+    { value: 'Uncharted', label: 'Uncharted' },
+]
+
+const toItems = (list: Game[]): TierItem[] =>
+    list.map((g) => ({
+        rating: g.rating,
+        name: g.name,
+        image: g.image,
+        url: g.url,
+        tooltip: `${g.name} · ${g.platform} · ${g.year}`,
+    }))
 
 const PlayStation: NextPage = () => {
+    const [filter, setFilter] = useState<SeriesFilter>('all')
+
+    const items = useMemo(() => {
+        const filtered = filter === 'all' ? games : games.filter((g) => g.name.includes(filter))
+        return toItems(filtered)
+    }, [filter])
+
     return (
         <div className="min-h-screen flex flex-col">
             <MetaData
@@ -54,6 +73,24 @@ const PlayStation: NextPage = () => {
             </section>
 
             <section className="relative z-10 flex-1 max-w-7xl mx-auto w-full px-5 md:px-8 lg:px-12 pb-20">
+                <div className="mb-4 flex items-center gap-2">
+                    {filterOptions.map((opt) => (
+                        <button
+                            key={opt.value}
+                            type="button"
+                            onClick={() => setFilter(opt.value)}
+                            className={
+                                'px-3 py-1.5 rounded-full text-xs font-medium border transition-colors ' +
+                                (filter === opt.value
+                                    ? 'bg-white text-slate-900 border-white'
+                                    : 'bg-white/5 text-slate-300 border-white/10 hover:bg-white/10 hover:text-white')
+                            }
+                        >
+                            {opt.label}
+                        </button>
+                    ))}
+                </div>
+
                 <TierList items={items} tileAspect="3 / 4" />
 
                 <p className="mt-4 text-xs text-slate-500">

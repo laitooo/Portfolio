@@ -29,6 +29,15 @@
         },
         {
             "rating": 9,
+            "name": "The Last of Us Remastered",
+            "image": "/images/playstation/the-last-of-us-remastered.jpg",
+            "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+            "genre": "Action-Adventure",
+            "year": 2014,
+            "platform": "PS4"
+        },
+        {
+            "rating": 9,
             "name": "Uncharted 4: A Thief's End",
             "image": "/images/playstation/uncharted-4.jpg",
             "url": "https://en.wikipedia.org/wiki/Uncharted_4:_A_Thief%27s_End",
@@ -70,6 +79,15 @@
             "url": "https://en.wikipedia.org/wiki/Uncharted_3:_Drake%27s_Deception",
             "genre": "Action-Adventure",
             "year": 2011,
+            "platform": "PlayStation"
+        },
+        {
+            "rating": 4,
+            "name": "Cyberpunk 2077",
+            "image": "/images/playstation/cyberpunk-2077.jpg",
+            "url": "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+            "genre": "Action-RPG",
+            "year": 2020,
             "platform": "PlayStation"
         },
         {

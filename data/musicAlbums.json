@@ -56,6 +56,15 @@
         },
         {
             "rating": 9,
+            "name": "minor",
+            "image": "/images/music/minor.png",
+            "url": "https://open.spotify.com/album/2UZw04wDxLVceADw2Gi1Qy",
+            "artist": "Gracie Abrams",
+            "genre": "Bedroom Pop / Pop",
+            "year": 2020
+        },
+        {
+            "rating": 9,
             "name": "THE TORTURED POETS DEPARTMENT",
             "image": "/images/music/the-tortured-poets-department.png",
             "url": "https://open.spotify.com/album/1Mo4aZ8pdj6L1jx8zSwJnt",
@@ -65,12 +74,30 @@
         },
         {
             "rating": 9,
-            "name": "Red (Taylor's Version)",
-            "image": "/images/music/red-taylors-version.png",
-            "url": "https://open.spotify.com/album/6kZ42qRrzov54LcAk4onW9",
-            "artist": "Taylor Swift",
-            "genre": "Country Pop / Pop Rock",
+            "name": "Therapy",
+            "image": "/images/music/therapy.png",
+            "url": "https://open.spotify.com/album/4AeowfpQNCScPBpPhnovKM",
+            "artist": "Anne-Marie",
+            "genre": "Pop",
             "year": 2021
+        },
+        {
+            "rating": 9,
+            "name": "reputation",
+            "image": "/images/music/reputation.png",
+            "url": "https://open.spotify.com/album/6DEjYFkNZh67HP7R9PSZvv",
+            "artist": "Taylor Swift",
+            "genre": "Electropop / Pop",
+            "year": 2017
+        },
+        {
+            "rating": 9,
+            "name": "Midnights",
+            "image": "/images/music/midnights.png",
+            "url": "https://open.spotify.com/album/151w1FgRZfnKZA9FEcg9Z3",
+            "artist": "Taylor Swift",
+            "genre": "Synth-Pop / Pop",
+            "year": 2022
         },
         {
             "rating": 9,
@@ -80,6 +107,24 @@
             "artist": "Ed Sheeran",
             "genre": "Pop",
             "year": 2017
+        },
+        {
+            "rating": 9,
+            "name": "25",
+            "image": "/images/music/adele-25.png",
+            "url": "https://open.spotify.com/album/6TVfiWmo8KtflUAmkK9gGF",
+            "artist": "Adele",
+            "genre": "Pop / Soul",
+            "year": 2015
+        },
+        {
+            "rating": 9,
+            "name": "Red (Taylor's Version)",
+            "image": "/images/music/red-taylors-version.png",
+            "url": "https://open.spotify.com/album/6kZ42qRrzov54LcAk4onW9",
+            "artist": "Taylor Swift",
+            "genre": "Country Pop / Pop Rock",
+            "year": 2021
         },
         {
             "rating": 8,
@@ -92,12 +137,84 @@
         },
         {
             "rating": 8,
+            "name": "Lover",
+            "image": "/images/music/lover.png",
+            "url": "https://open.spotify.com/album/1NAmidJlEaVgA3MpcPFYGq",
+            "artist": "Taylor Swift",
+            "genre": "Pop",
+            "year": 2019
+        },
+        {
+            "rating": 8,
+            "name": "SOUR",
+            "image": "/images/music/sour.png",
+            "url": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
+            "artist": "Olivia Rodrigo",
+            "genre": "Pop / Pop Rock",
+            "year": 2021
+        },
+        {
+            "rating": 8,
+            "name": "Fine Line",
+            "image": "/images/music/fine-line.png",
+            "url": "https://open.spotify.com/album/7xV2TzoaVc0ycW7fwBwAml",
+            "artist": "Harry Styles",
+            "genre": "Pop Rock / Soft Rock",
+            "year": 2019
+        },
+        {
+            "rating": 8,
             "name": "The Life of a Showgirl",
             "image": "/images/music/the-life-of-a-showgirl.png",
             "url": "https://open.spotify.com/album/4a6NzYL1YHRUgx9e3YZI6I",
             "artist": "Taylor Swift",
             "genre": "Pop",
             "year": 2025
+        },
+        {
+            "rating": 8,
+            "name": "Superache",
+            "image": "/images/music/superache.png",
+            "url": "https://open.spotify.com/album/5hIOd0FvjlgG4uLjXHkFWI",
+            "artist": "Conan Gray",
+            "genre": "Pop / Alternative Pop",
+            "year": 2022
+        },
+        {
+            "rating": 7,
+            "name": "Midnight Memories",
+            "image": "/images/music/midnight-memories.png",
+            "url": "https://open.spotify.com/album/7p1fX8aUySrBdx4WSYspOu",
+            "artist": "One Direction",
+            "genre": "Pop Rock / Pop",
+            "year": 2013
+        },
+        {
+            "rating": 7,
+            "name": "Speak Now (Taylor's Version)",
+            "image": "/images/music/speak-now-taylors-version.png",
+            "url": "https://open.spotify.com/album/5AEDGbliTTfjOB8TSm1sxt",
+            "artist": "Taylor Swift",
+            "genre": "Country Pop / Pop Rock",
+            "year": 2023
+        },
+        {
+            "rating": 7,
+            "name": "All My Demons Greeting Me As A Friend",
+            "image": "/images/music/all-my-demons-greeting-me-as-a-friend.png",
+            "url": "https://open.spotify.com/album/69YLD3zIxQt55bHjVlhLTP",
+            "artist": "AURORA",
+            "genre": "Art Pop / Indie Folk",
+            "year": 2016
+        },
+        {
+            "rating": 7,
+            "name": "Kid Krow",
+            "image": "/images/music/kid-krow.png",
+            "url": "https://open.spotify.com/album/2CMlkzFI2oDAy5MbyV7OV5",
+            "artist": "Conan Gray",
+            "genre": "Bedroom Pop / Pop",
+            "year": 2020
         },
         {
             "rating": 7,
@@ -110,12 +227,48 @@
         },
         {
             "rating": 7,
-            "name": "Speak Now (Taylor's Version)",
-            "image": "/images/music/speak-now-taylors-version.png",
-            "url": "https://open.spotify.com/album/5AEDGbliTTfjOB8TSm1sxt",
+            "name": "Know-It-All",
+            "image": "/images/music/know-it-all.png",
+            "url": "https://open.spotify.com/album/7HnbhIDKXIBhMR4EPGuMgu",
+            "artist": "Alessia Cara",
+            "genre": "Pop / R&B",
+            "year": 2015
+        },
+        {
+            "rating": 7,
+            "name": "Fearless (Taylor's Version)",
+            "image": "/images/music/fearless-taylors-version.png",
+            "url": "https://open.spotify.com/album/4hDok0OAJd57SGIT8xuWJH",
             "artist": "Taylor Swift",
-            "genre": "Country Pop / Pop Rock",
+            "genre": "Country Pop",
+            "year": 2021
+        },
+        {
+            "rating": 6,
+            "name": "GUTS",
+            "image": "/images/music/guts.png",
+            "url": "https://open.spotify.com/album/1xJHno7SmdVtZAtXbdbDZp",
+            "artist": "Olivia Rodrigo",
+            "genre": "Pop Rock / Alternative Pop",
             "year": 2023
+        },
+        {
+            "rating": 6,
+            "name": "The Art of Loving",
+            "image": "/images/music/the-art-of-loving.png",
+            "url": "https://open.spotify.com/album/0l8zYqoUeBYg47Gmevq9HZ",
+            "artist": "Olivia Dean",
+            "genre": "Soul / Pop",
+            "year": 2025
+        },
+        {
+            "rating": 4,
+            "name": "Taylor Swift",
+            "image": "/images/music/taylor-swift.png",
+            "url": "https://open.spotify.com/album/2ANJdP4RUyCtAndMZczAjd",
+            "artist": "Taylor Swift",
+            "genre": "Country Pop",
+            "year": 2006
         },
         {
             "rating": 3,
