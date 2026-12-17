@@ -83,12 +83,39 @@
         },
         {
             "rating": 9,
+            "name": "Short n' Sweet",
+            "image": "/images/music/short-n-sweet.png",
+            "url": "https://open.spotify.com/album/3WzBIQmn2hrulLeTY9smkk",
+            "artist": "Sabrina Carpenter",
+            "genre": "Pop",
+            "year": 2024
+        },
+        {
+            "rating": 9,
+            "name": "Norman Fucking Rockwell!",
+            "image": "/images/music/norman-fucking-rockwell.png",
+            "url": "https://open.spotify.com/album/5XpEKORZ4y6OrCZSKsi46A",
+            "artist": "Lana Del Rey",
+            "genre": "Alternative / Indie Pop",
+            "year": 2019
+        },
+        {
+            "rating": 9,
             "name": "reputation",
             "image": "/images/music/reputation.png",
             "url": "https://open.spotify.com/album/6DEjYFkNZh67HP7R9PSZvv",
             "artist": "Taylor Swift",
             "genre": "Electropop / Pop",
             "year": 2017
+        },
+        {
+            "rating": 9,
+            "name": "Speak Your Mind",
+            "image": "/images/music/speak-your-mind.png",
+            "url": "https://open.spotify.com/album/7lPoGKpCGgdKFAxpudhAH5",
+            "artist": "Anne-Marie",
+            "genre": "Pop",
+            "year": 2018
         },
         {
             "rating": 9,
@@ -191,6 +218,15 @@
         },
         {
             "rating": 7,
+            "name": "This Is Acting",
+            "image": "/images/music/this-is-acting.png",
+            "url": "https://open.spotify.com/album/2eV6DIPDnGl1idcjww6xyX",
+            "artist": "Sia",
+            "genre": "Pop",
+            "year": 2016
+        },
+        {
+            "rating": 7,
             "name": "Speak Now (Taylor's Version)",
             "image": "/images/music/speak-now-taylors-version.png",
             "url": "https://open.spotify.com/album/5AEDGbliTTfjOB8TSm1sxt",
@@ -251,6 +287,15 @@
             "artist": "Olivia Rodrigo",
             "genre": "Pop Rock / Alternative Pop",
             "year": 2023
+        },
+        {
+            "rating": 6,
+            "name": "The Click",
+            "image": "/images/music/the-click.png",
+            "url": "https://open.spotify.com/album/6JQLDydERhZKXqwQLb9uUY",
+            "artist": "AJR",
+            "genre": "Indie Pop / Electropop",
+            "year": 2017
         },
         {
             "rating": 6,

@@ -21,12 +21,13 @@ type Game = {
 
 const games = playstationGames.games as Game[]
 
-type SeriesFilter = 'all' | "Assassin's Creed" | 'Uncharted'
+type SeriesFilter = 'all' | "Assassin's Creed" | 'Uncharted' | 'Far Cry'
 
 const filterOptions: { value: SeriesFilter; label: string }[] = [
     { value: 'all', label: 'All' },
     { value: "Assassin's Creed", label: "Assassin's Creed" },
     { value: 'Uncharted', label: 'Uncharted' },
+    { value: 'Far Cry', label: 'Far Cry' },
 ]
 
 const toItems = (list: Game[]): TierItem[] =>

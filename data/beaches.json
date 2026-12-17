@@ -1,0 +1,53 @@
+{
+    "beaches": [
+        {
+            "rating": 10,
+            "name": "Pantai Tengah",
+            "image": "/images/beaches/pantai-tengah.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Pantai+Tengah,+Langkawi,+Malaysia",
+            "location": "Langkawi, Malaysia"
+        },
+        {
+            "rating": 9,
+            "name": "Night Beach 24/7",
+            "image": "/images/beaches/night-beach.jpg",
+            "url": "https://maps.app.goo.gl/z8m9LdHSPisrrg9x9",
+            "location": "Jumeirah 3, Dubai, UAE"
+        },
+        {
+            "rating": 9,
+            "name": "Luluyah Beach",
+            "image": "/images/beaches/luluyah-beach.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Luluyah+Beach,+Khor+Fakkan,+UAE",
+            "location": "Khor Fakkan, Sharjah, UAE"
+        },
+        {
+            "rating": 8,
+            "name": "Ajman Beach",
+            "image": "/images/beaches/ajman-beach.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Ajman+Beach,+UAE",
+            "location": "Al Rumaila 2, Ajman, UAE"
+        },
+        {
+            "rating": 7,
+            "name": "Dubai Marina Beach",
+            "image": "/images/beaches/marina-beach.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Marina+Beach,+Dubai,+UAE",
+            "location": "Dubai Marina, Dubai, UAE"
+        },
+        {
+            "rating": 5,
+            "name": "Tuti Beach",
+            "image": "/images/beaches/tuti-beach.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Tuti+Beach,+Khartoum,+Sudan",
+            "location": "Tuti Island, Khartoum, Sudan"
+        },
+        {
+            "rating": 4,
+            "name": "Nyali Beach",
+            "image": "/images/beaches/nyali-beach.jpg",
+            "url": "https://www.google.com/maps/search/?api=1&query=Nyali+Beach,+Mombasa,+Kenya",
+            "location": "Mombasa, Kenya"
+        }
+    ]
+}
