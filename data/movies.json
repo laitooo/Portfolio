@@ -24,6 +24,17 @@
         },
         {
             "rating": 10,
+            "name": "Avengers: Endgame",
+            "image": "/images/movies/avengers-endgame.jpg",
+            "url": "https://www.youtube.com/watch?v=L2NAh3CIdig",
+            "genre": "Adventure / Science Fiction / Action",
+            "year": 2019,
+            "director": "Anthony Russo, Joe Russo",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 10,
             "name": "Project Hail Mary",
             "image": "/images/movies/project-hail-mary.jpg",
             "url": "https://www.youtube.com/watch?v=m08TxIsFTRI",
@@ -32,6 +43,17 @@
             "director": "Phil Lord, Christopher Miller",
             "cinema": true,
             "marvel": false
+        },
+        {
+            "rating": 10,
+            "name": "Avengers: Infinity War",
+            "image": "/images/movies/avengers-infinity-war.jpg",
+            "url": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+            "genre": "Adventure / Action / Science Fiction",
+            "year": 2018,
+            "director": "Anthony Russo, Joe Russo",
+            "cinema": false,
+            "marvel": true
         },
         {
             "rating": 10,
@@ -56,6 +78,28 @@
             "marvel": false
         },
         {
+            "rating": 10,
+            "name": "Barbie",
+            "image": "/images/movies/barbie.jpg",
+            "url": "https://www.youtube.com/watch?v=pBk4NYhWNMM",
+            "genre": "Comedy / Adventure / Fantasy",
+            "year": 2023,
+            "director": "Greta Gerwig",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 9,
+            "name": "Captain America: Civil War",
+            "image": "/images/movies/captain-america-civil-war.jpg",
+            "url": "https://www.youtube.com/watch?v=43NWzay3W4s",
+            "genre": "Adventure / Action / Science Fiction",
+            "year": 2016,
+            "director": "Anthony Russo, Joe Russo",
+            "cinema": false,
+            "marvel": true
+        },
+        {
             "rating": 9,
             "name": "The Avengers",
             "image": "/images/movies/the-avengers.jpg",
@@ -63,6 +107,28 @@
             "genre": "Science Fiction / Action / Adventure",
             "year": 2012,
             "director": "Joss Whedon",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 9,
+            "name": "Spider-Man: No Way Home",
+            "image": "/images/movies/spider-man-no-way-home.jpg",
+            "url": "https://www.youtube.com/watch?v=1mTjfMFyPi8",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2021,
+            "director": "Jon Watts",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 9,
+            "name": "Guardians of the Galaxy Vol. 1",
+            "image": "/images/movies/guardians-of-the-galaxy.jpg",
+            "url": "https://www.youtube.com/watch?v=d96cjJhvlMA",
+            "genre": "Action / Science Fiction / Adventure",
+            "year": 2014,
+            "director": "James Gunn",
             "cinema": false,
             "marvel": true
         },
@@ -79,14 +145,36 @@
         },
         {
             "rating": 9,
-            "name": "The Invite",
-            "image": "/images/movies/the-invite.jpg",
-            "url": "https://www.youtube.com/watch?v=OJ19I9q_hOQ",
-            "genre": "Comedy / Drama / Romance",
-            "year": 2026,
-            "director": "Olivia Wilde",
+            "name": "Thor: Ragnarok",
+            "image": "/images/movies/thor-ragnarok.jpg",
+            "url": "https://www.youtube.com/watch?v=ue80QwXMRHg",
+            "genre": "Action / Adventure / Comedy / Science Fiction",
+            "year": 2017,
+            "director": "Taika Waititi",
             "cinema": false,
-            "marvel": false
+            "marvel": true
+        },
+        {
+            "rating": 8,
+            "name": "Guardians of the Galaxy Vol. 2",
+            "image": "/images/movies/guardians-of-the-galaxy-vol-2.jpg",
+            "url": "https://www.youtube.com/watch?v=wUn05hdkhjM",
+            "genre": "Science Fiction / Adventure / Action",
+            "year": 2017,
+            "director": "James Gunn",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 8,
+            "name": "Avengers: Age of Ultron",
+            "image": "/images/movies/avengers-age-of-ultron.jpg",
+            "url": "https://www.youtube.com/watch?v=MZoO8QVMxkk",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2015,
+            "director": "Joss Whedon",
+            "cinema": false,
+            "marvel": true
         },
         {
             "rating": 8,
@@ -112,13 +200,24 @@
         },
         {
             "rating": 8,
-            "name": "The Fall Guy",
-            "image": "/images/movies/the-fall-guy.jpg",
-            "url": "https://www.youtube.com/watch?v=j7jPnwVGdZ8",
-            "genre": "Action / Comedy / Romance",
-            "year": 2024,
-            "director": "David Leitch",
-            "cinema": true,
+            "name": "Spider-Man: Homecoming",
+            "image": "/images/movies/spider-man-homecoming.jpg",
+            "url": "https://www.youtube.com/watch?v=rk-dF1lIbIg",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2017,
+            "director": "Jon Watts",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 8,
+            "name": "Dead Poets Society",
+            "image": "/images/movies/dead-poets-society.jpg",
+            "url": "https://www.youtube.com/watch?v=ye4KFyWu2do",
+            "genre": "Drama",
+            "year": 1989,
+            "director": "Peter Weir",
+            "cinema": false,
             "marvel": false
         },
         {
@@ -130,6 +229,17 @@
             "year": 2025,
             "director": "Paul Feig",
             "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 8,
+            "name": "The Invite",
+            "image": "/images/movies/the-invite.jpg",
+            "url": "https://www.youtube.com/watch?v=OJ19I9q_hOQ",
+            "genre": "Comedy / Drama / Romance",
+            "year": 2026,
+            "director": "Olivia Wilde",
+            "cinema": false,
             "marvel": false
         },
         {
@@ -178,6 +288,28 @@
         },
         {
             "rating": 7,
+            "name": "Doctor Strange",
+            "image": "/images/movies/doctor-strange.jpg",
+            "url": "https://www.youtube.com/watch?v=HSzx-zryEgM",
+            "genre": "Fantasy / Adventure / Action",
+            "year": 2016,
+            "director": "Scott Derrickson",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 7,
+            "name": "Spider-Man: Far From Home",
+            "image": "/images/movies/spider-man-far-from-home.jpg",
+            "url": "https://www.youtube.com/watch?v=LFoz8ZJWmPs",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2019,
+            "director": "Jon Watts",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 7,
             "name": "Thor",
             "image": "/images/movies/thor.jpg",
             "url": "https://www.youtube.com/watch?v=JOddp-nlNvQ",
@@ -189,12 +321,34 @@
         },
         {
             "rating": 7,
+            "name": "Captain America: The Winter Soldier",
+            "image": "/images/movies/captain-america-the-winter-soldier.jpg",
+            "url": "https://www.youtube.com/watch?v=tbayiPxkUMM",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2014,
+            "director": "Anthony Russo, Joe Russo",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 7,
             "name": "Verity",
             "image": "/images/movies/verity.jpg",
             "url": "https://www.youtube.com/watch?v=c8QY7oHGJww",
             "genre": "Psychological Thriller",
             "year": 2026,
             "director": "Michael Showalter",
+            "cinema": true,
+            "marvel": false
+        },
+        {
+            "rating": 7,
+            "name": "The Fall Guy",
+            "image": "/images/movies/the-fall-guy.jpg",
+            "url": "https://www.youtube.com/watch?v=j7jPnwVGdZ8",
+            "genre": "Action / Comedy / Romance",
+            "year": 2024,
+            "director": "David Leitch",
             "cinema": true,
             "marvel": false
         },
@@ -233,14 +387,14 @@
         },
         {
             "rating": 7,
-            "name": "People We Meet on Vacation",
-            "image": "/images/movies/people-we-meet-on-vacation.jpg",
-            "url": "https://www.youtube.com/watch?v=m1C9DTOUH5s",
-            "genre": "Comedy / Romance",
-            "year": 2026,
-            "director": "Brett Haley",
+            "name": "Doctor Strange in the Multiverse of Madness",
+            "image": "/images/movies/doctor-strange-multiverse-of-madness.jpg",
+            "url": "https://www.youtube.com/watch?v=Rf8LAYJSOL8",
+            "genre": "Fantasy / Action / Adventure",
+            "year": 2022,
+            "director": "Sam Raimi",
             "cinema": false,
-            "marvel": false
+            "marvel": true
         },
         {
             "rating": 6,
@@ -255,6 +409,39 @@
         },
         {
             "rating": 6,
+            "name": "Oppenheimer",
+            "image": "/images/movies/oppenheimer.jpg",
+            "url": "https://www.youtube.com/watch?v=bK6ldnjE3Y0",
+            "genre": "Drama / History / War",
+            "year": 2023,
+            "director": "Christopher Nolan",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 6,
+            "name": "Captain Marvel",
+            "image": "/images/movies/captain-marvel.jpg",
+            "url": "https://www.youtube.com/watch?v=Z1BCujX3pw8",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2019,
+            "director": "Anna Boden, Ryan Fleck",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
+            "name": "Shang-Chi and the Legend of the Ten Rings",
+            "image": "/images/movies/shang-chi.jpg",
+            "url": "https://www.youtube.com/watch?v=8YjFbMbfXaQ",
+            "genre": "Action / Adventure / Fantasy",
+            "year": 2021,
+            "director": "Destin Daniel Cretton",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
             "name": "Thunderbolts*",
             "image": "/images/movies/thunderbolts.jpg",
             "url": "https://www.youtube.com/watch?v=-sAOWhvheK8",
@@ -263,6 +450,39 @@
             "director": "Jake Schreier",
             "cinema": true,
             "marvel": true
+        },
+        {
+            "rating": 6,
+            "name": "Thor: Love and Thunder",
+            "image": "/images/movies/thor-love-and-thunder.jpg",
+            "url": "https://www.youtube.com/watch?v=Go8nTmfrQd8",
+            "genre": "Fantasy / Action / Comedy",
+            "year": 2022,
+            "director": "Taika Waititi",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
+            "name": "Ant-Man",
+            "image": "/images/movies/ant-man.jpg",
+            "url": "https://www.youtube.com/watch?v=pWdKf3MneyI",
+            "genre": "Science Fiction / Adventure / Action",
+            "year": 2015,
+            "director": "Peyton Reed",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
+            "name": "People We Meet on Vacation",
+            "image": "/images/movies/people-we-meet-on-vacation.jpg",
+            "url": "https://www.youtube.com/watch?v=m1C9DTOUH5s",
+            "genre": "Comedy / Romance",
+            "year": 2026,
+            "director": "Brett Haley",
+            "cinema": false,
+            "marvel": false
         },
         {
             "rating": 6,
@@ -283,6 +503,17 @@
             "genre": "Action / Science Fiction / Adventure",
             "year": 2008,
             "director": "Jon Favreau",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 5,
+            "name": "Black Panther",
+            "image": "/images/movies/black-panther.jpg",
+            "url": "https://www.youtube.com/watch?v=xjDjIWPwcPU",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2018,
+            "director": "Ryan Coogler",
             "cinema": false,
             "marvel": true
         },
@@ -364,6 +595,17 @@
             "marvel": false
         },
         {
+            "rating": 4,
+            "name": "In a Holidaze",
+            "image": "/images/movies/in-a-holidaze.jpg",
+            "url": "https://www.youtube.com/watch?v=5f1H5Rk9l4o",
+            "genre": "Romance / Comedy / Fantasy",
+            "year": 2026,
+            "director": "Tiffany Paulsen",
+            "cinema": false,
+            "marvel": false
+        },
+        {
             "rating": 3,
             "name": "The Incredible Hulk",
             "image": "/images/movies/the-incredible-hulk.jpg",
@@ -371,6 +613,17 @@
             "genre": "Science Fiction / Action / Adventure",
             "year": 2008,
             "director": "Louis Leterrier",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 3,
+            "name": "Black Widow",
+            "image": "/images/movies/black-widow.jpg",
+            "url": "https://www.youtube.com/watch?v=ybji16u608U",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2021,
+            "director": "Cate Shortland",
             "cinema": false,
             "marvel": true
         },
@@ -384,6 +637,17 @@
             "director": "Zach Cregger",
             "cinema": false,
             "marvel": false
+        },
+        {
+            "rating": 2,
+            "name": "Ant-Man and the Wasp",
+            "image": "/images/movies/ant-man-and-the-wasp.jpg",
+            "url": "https://www.youtube.com/watch?v=8_rTIAOohas",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2018,
+            "director": "Peyton Reed",
+            "cinema": false,
+            "marvel": true
         },
         {
             "rating": 1,

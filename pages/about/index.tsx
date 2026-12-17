@@ -87,7 +87,12 @@ const hobbies: { icon: JSX.Element; label: string; href?: string; hint?: string 
     { icon: HobbyIcons.movies,    label: 'Watching movies',      href: '/movies',      hint: 'See my picks' },
     { icon: HobbyIcons.languages, label: 'Learning languages' },
     { icon: HobbyIcons.tv,        label: 'Watching TV shows' },
-    { icon: HobbyIcons.beach,     label: 'Relaxing on the beach' },
+    {
+        icon: HobbyIcons.beach,
+        label: 'Relaxing on the beach',
+        // Dev-only page — only link to it outside production (see pages/beaches).
+        ...(process.env.NODE_ENV !== 'production' && { href: '/beaches', hint: 'See my favorite beaches' }),
+    },
 ]
 
 const spokenLanguages: { name: string; level: string; code: string; dots: number }[] = [

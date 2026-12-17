@@ -74,6 +74,15 @@
         },
         {
             "rating": 7,
+            "name": "Far Cry 5",
+            "image": "/images/playstation/far-cry-5.jpg",
+            "url": "https://en.wikipedia.org/wiki/Far_Cry_5",
+            "genre": "First-Person Shooter",
+            "year": 2018,
+            "platform": "PlayStation 4"
+        },
+        {
+            "rating": 7,
             "name": "Uncharted 3: Drake's Deception",
             "image": "/images/playstation/uncharted-3.jpg",
             "url": "https://en.wikipedia.org/wiki/Uncharted_3:_Drake%27s_Deception",

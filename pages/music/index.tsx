@@ -19,12 +19,15 @@ type Album = {
 
 const albums = musicAlbums.albums as Album[]
 
-type ArtistFilter = 'all' | 'Taylor Swift' | 'Olivia Rodrigo'
+type ArtistFilter = 'all' | 'Taylor Swift' | 'Olivia Rodrigo' | 'Lana Del Rey' | 'Conan Gray' | 'Anne-Marie'
 
 const filterOptions: { value: ArtistFilter; label: string }[] = [
     { value: 'all', label: 'All' },
     { value: 'Taylor Swift', label: 'Taylor Swift' },
     { value: 'Olivia Rodrigo', label: 'Olivia Rodrigo' },
+    { value: 'Lana Del Rey', label: 'Lana Del Rey' },
+    { value: 'Conan Gray', label: 'Conan Gray' },
+    { value: 'Anne-Marie', label: 'Anne-Marie' },
 ]
 
 const toItems = (list: Album[]): TierItem[] =>
