@@ -17,17 +17,19 @@ type Movie = {
     director?: string
     cinema?: boolean
     marvel?: boolean
+    xmen?: boolean
 }
 
 const movies = moviesData.movies as Movie[]
 
-type Filter = 'all' | 'cinema' | 'not-cinema' | 'marvel'
+type Filter = 'all' | 'cinema' | 'not-cinema' | 'marvel' | 'xmen'
 
 const filterOptions: { value: Filter; label: string }[] = [
     { value: 'all', label: 'All' },
     { value: 'cinema', label: 'Cinema' },
     { value: 'not-cinema', label: 'Not cinema' },
     { value: 'marvel', label: 'Marvel' },
+    { value: 'xmen', label: 'X-Men' },
 ]
 
 const toItems = (list: Movie[]): TierItem[] =>
@@ -51,6 +53,8 @@ const Movies: NextPage = () => {
                     return !m.cinema
                 case 'marvel':
                     return m.marvel
+                case 'xmen':
+                    return m.xmen
                 default:
                     return true
             }

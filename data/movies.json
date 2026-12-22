@@ -310,6 +310,17 @@
         },
         {
             "rating": 7,
+            "name": "Guardians of the Galaxy Vol. 3",
+            "image": "/images/movies/guardians-of-the-galaxy-vol-3.jpg",
+            "url": "https://www.youtube.com/watch?v=AAE5VZktooM",
+            "genre": "Science Fiction / Adventure / Action",
+            "year": 2023,
+            "director": "James Gunn",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 7,
             "name": "Thor",
             "image": "/images/movies/thor.jpg",
             "url": "https://www.youtube.com/watch?v=JOddp-nlNvQ",
@@ -453,6 +464,17 @@
         },
         {
             "rating": 6,
+            "name": "Captain America: Brave New World",
+            "image": "/images/movies/captain-america-brave-new-world.jpg",
+            "url": "https://www.youtube.com/watch?v=5PSzFLV-EyQ",
+            "genre": "Action / Thriller / Science Fiction",
+            "year": 2025,
+            "director": "Julius Onah",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 6,
             "name": "Thor: Love and Thunder",
             "image": "/images/movies/thor-love-and-thunder.jpg",
             "url": "https://www.youtube.com/watch?v=Go8nTmfrQd8",
@@ -519,6 +541,17 @@
         },
         {
             "rating": 5,
+            "name": "Ant-Man and the Wasp: Quantumania",
+            "image": "/images/movies/ant-man-quantumania.jpg",
+            "url": "https://www.youtube.com/watch?v=5WfTEZJnv_8",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2023,
+            "director": "Peyton Reed",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 5,
             "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
             "image": "/images/movies/demon-slayer-infinity-castle.jpg",
             "url": "https://www.youtube.com/watch?v=seX6WMONCkU",
@@ -536,6 +569,29 @@
             "genre": "Drama / Romance",
             "year": 2005,
             "director": "Joe Wright",
+            "cinema": false,
+            "marvel": false
+        },
+        {
+            "rating": 5,
+            "name": "X-Men",
+            "image": "/images/movies/x-men.jpg",
+            "url": "https://www.youtube.com/watch?v=s4Wqw8tqgdM",
+            "genre": "Adventure / Action / Science Fiction",
+            "year": 2000,
+            "director": "Bryan Singer",
+            "cinema": false,
+            "marvel": false,
+            "xmen": true
+        },
+        {
+            "rating": 5,
+            "name": "Dune",
+            "image": "/images/movies/dune.jpg",
+            "url": "https://www.youtube.com/watch?v=w0HgHet0sxg",
+            "genre": "Science Fiction / Adventure",
+            "year": 2021,
+            "director": "Denis Villeneuve",
             "cinema": false,
             "marvel": false
         },
@@ -571,6 +627,29 @@
             "director": "Will Gluck",
             "cinema": false,
             "marvel": false
+        },
+        {
+            "rating": 4,
+            "name": "Black Panther: Wakanda Forever",
+            "image": "/images/movies/wakanda-forever.jpg",
+            "url": "https://www.youtube.com/watch?v=_Z3QKkl1WyM",
+            "genre": "Action / Adventure / Science Fiction",
+            "year": 2022,
+            "director": "Ryan Coogler",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 4,
+            "name": "X2: X-Men United",
+            "image": "/images/movies/x2-x-men-united.jpg",
+            "url": "https://www.youtube.com/watch?v=yVzqz_zpP20",
+            "genre": "Adventure / Action / Science Fiction",
+            "year": 2003,
+            "director": "Bryan Singer",
+            "cinema": false,
+            "marvel": false,
+            "xmen": true
         },
         {
             "rating": 4,
@@ -646,6 +725,17 @@
             "genre": "Action / Adventure / Science Fiction",
             "year": 2018,
             "director": "Peyton Reed",
+            "cinema": false,
+            "marvel": true
+        },
+        {
+            "rating": 2,
+            "name": "The Marvels",
+            "image": "/images/movies/the-marvels.jpg",
+            "url": "https://www.youtube.com/watch?v=uwmDH12MAA4",
+            "genre": "Science Fiction / Adventure / Action",
+            "year": 2023,
+            "director": "Nia DaCosta",
             "cinema": false,
             "marvel": true
         },

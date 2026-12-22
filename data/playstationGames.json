@@ -55,6 +55,15 @@
             "platform": "PlayStation"
         },
         {
+            "rating": 9,
+            "name": "God of War",
+            "image": "/images/playstation/god-of-war.jpg",
+            "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+            "genre": "Action-Adventure",
+            "year": 2018,
+            "platform": "PS4"
+        },
+        {
             "rating": 8,
             "name": "Far Cry 6",
             "image": "/images/playstation/far-cry-6.jpg",
